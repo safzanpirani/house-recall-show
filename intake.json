@@ -1,0 +1,76 @@
+{
+  "model": "gpt-6.3-astra",
+  "usage": {
+    "input": 766,
+    "cacheRead": 2688,
+    "output": 201,
+    "total": 3655
+  },
+  "answer": [
+    {
+      "id": "01",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "02",
+      "route": "NS",
+      "stepFree": false
+    },
+    {
+      "id": "03",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "04",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "05",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "06",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "07",
+      "route": "WR",
+      "stepFree": true
+    },
+    {
+      "id": "08",
+      "route": "NL",
+      "stepFree": true
+    },
+    {
+      "id": "09",
+      "route": "ES",
+      "stepFree": false
+    },
+    {
+      "id": "10",
+      "route": "WR",
+      "stepFree": true
+    },
+    {
+      "id": "11",
+      "route": "NS",
+      "stepFree": false
+    },
+    {
+      "id": "12",
+      "route": "ES",
+      "stepFree": false
+    },
+    {
+      "id": "04",
+      "route": "WR",
+      "stepFree": true
+    }
+  ]
+}

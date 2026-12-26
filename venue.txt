@@ -1,0 +1,5 @@
+Lantern Theatre access sheet LTN-42. Use the following routes and replacements for tonight only. Entries use route code, label, access class, replacement code. A closure includes its start and excludes its end. Confirm every change with the house manager.
+NL | North lift | step-free | WR
+WR | West ramp | step-free | NL
+NS | North stairs | stairs | ES
+ES | East stairs | stairs | NS

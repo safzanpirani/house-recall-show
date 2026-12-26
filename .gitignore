@@ -1,0 +1,10 @@
+__pycache__/
+.env*
+*.key
+*.sqlite*
+*.mp4
+*.png
+.cache/
+node_modules/
+package-lock.json
+demo/dist/

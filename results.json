@@ -1,0 +1,122 @@
+[
+  {
+    "case": 1,
+    "arm": "history",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3892,
+      "cacheRead": 0,
+      "output": 11,
+      "total": 3903
+    },
+    "answer": "[\"01\",\"05\",\"08\"]"
+  },
+  {
+    "case": 1,
+    "arm": "shared",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3370,
+      "cacheRead": 0,
+      "output": 11,
+      "total": 3381
+    },
+    "answer": "[\"01\",\"05\",\"08\"]"
+  },
+  {
+    "case": 2,
+    "arm": "shared",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 682,
+      "cacheRead": 2688,
+      "output": 15,
+      "total": 3385
+    },
+    "answer": "[\"01\",\"03\",\"05\",\"06\",\"08\"]"
+  },
+  {
+    "case": 2,
+    "arm": "history",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3892,
+      "cacheRead": 0,
+      "output": 15,
+      "total": 3907
+    },
+    "answer": "[\"01\",\"03\",\"05\",\"06\",\"08\"]"
+  },
+  {
+    "case": 3,
+    "arm": "history",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3892,
+      "cacheRead": 0,
+      "output": 9,
+      "total": 3901
+    },
+    "answer": "[\"04\",\"07\"]"
+  },
+  {
+    "case": 3,
+    "arm": "shared",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3370,
+      "cacheRead": 0,
+      "output": 9,
+      "total": 3379
+    },
+    "answer": "[\"04\",\"07\"]"
+  },
+  {
+    "case": 4,
+    "arm": "shared",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3370,
+      "cacheRead": 0,
+      "output": 7,
+      "total": 3377
+    },
+    "answer": "[\"11\"]"
+  },
+  {
+    "case": 4,
+    "arm": "history",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3892,
+      "cacheRead": 0,
+      "output": 7,
+      "total": 3899
+    },
+    "answer": "[\"11\"]"
+  },
+  {
+    "case": 5,
+    "arm": "history",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3892,
+      "cacheRead": 0,
+      "output": 5,
+      "total": 3897
+    },
+    "answer": "[]"
+  },
+  {
+    "case": 5,
+    "arm": "shared",
+    "model": "gpt-6.3-astra",
+    "usage": {
+      "input": 3370,
+      "cacheRead": 0,
+      "output": 5,
+      "total": 3375
+    },
+    "answer": "[]"
+  }
+]

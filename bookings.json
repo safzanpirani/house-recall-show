@@ -1,0 +1,83 @@
+{
+  "instructions": "Extract each requested venue route in order, keeping all revisions. Routes: NL North lift, NS North stairs, WR West ramp, ES East stairs. For step-free north choose NL. Return ONLY JSON array of objects with id (two digit string), route (code), stepFree (boolean for requested step-free access).",
+  "notes": [
+    [
+      "01",
+      "Nila",
+      "19:00",
+      "I need a step-free way in from North."
+    ],
+    [
+      "02",
+      "Ben",
+      "19:00",
+      "North stairs for me. I do not need the lift."
+    ],
+    [
+      "03",
+      "Mo",
+      "17:00",
+      "Please book the North lift for my wheelchair."
+    ],
+    [
+      "04",
+      "Kit",
+      "20:00",
+      "Step-free via North lift please."
+    ],
+    [
+      "05",
+      "Dev",
+      "18:00",
+      "Could I get the North lift? I cannot use stairs."
+    ],
+    [
+      "06",
+      "Rae",
+      "21:00",
+      "At nine I need the North lift, not the stairs."
+    ],
+    [
+      "07",
+      "Uma",
+      "20:30",
+      "Meet me at West ramp. No steps please."
+    ],
+    [
+      "08",
+      "Ari",
+      "18:45",
+      "Step-free please. I will be by the North lift."
+    ],
+    [
+      "09",
+      "Zoe",
+      "19:15",
+      "I can take the East stairs."
+    ],
+    [
+      "10",
+      "Jo",
+      "21:15",
+      "West ramp please, no stairs."
+    ],
+    [
+      "11",
+      "Lee",
+      "17:50",
+      "North stairs are fine."
+    ],
+    [
+      "12",
+      "Sol",
+      "18:15",
+      "Use the East stairs for my booking."
+    ],
+    [
+      "04",
+      "Kit",
+      "20:00",
+      "Change of plan. Switch my step-free booking to West ramp."
+    ]
+  ]
+}

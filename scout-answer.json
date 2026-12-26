@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6.3-astra",
+  "usage": {
+    "input": 3270,
+    "cacheRead": 0,
+    "output": 31,
+    "total": 3301
+  },
+  "answer": "{\"route\":\"WR\",\"stepFree\":true,\"note\":\"Use the West ramp for step-free access if the North lift closes.\"}",
+  "prompt": "You are the route scout. Read the guest request and the venue sheet. Identify the correct fallback if the assigned entrance closes. Return JSON only with keys route (backup code), stepFree (boolean), note (one sentence naming the replacement and access requirement, max 90 chars).\n{\"assigned\":\"NL\",\"request\":\"I need a step-free way in from North.\",\"routes\":{\"ES\":{\"backup\":\"NS\",\"label\":\"East stairs\",\"stepFree\":false},\"NL\":{\"backup\":\"WR\",\"label\":\"North lift\",\"stepFree\":true},\"NS\":{\"backup\":\"ES\",\"label\":\"North stairs\",\"stepFree\":false},\"WR\":{\"backup\":\"NL\",\"label\":\"West ramp\",\"stepFree\":true}}}"
+}
